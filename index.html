@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Carolina Figueroa — Diseñadora visual · 3D · Motion</title>
+    <meta name="description" content="Portafolio de Carolina Figueroa: diseñadora visual senior y especialista audiovisual. 3D, motion graphics, experiencias interactivas y contenido con IA. Medellín, Colombia." />
+    <meta property="og:title" content="Carolina Figueroa — Visual Reel 2026" />
+    <meta property="og:image" content="media/reel_poster.jpg" />
+    <link rel="icon" href="img/logo-blanco.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;700&family=Montserrat:wght@500;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <script type="module" crossorigin src="/assets/index-r567_OM4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CcXc6A9Z.css">
+  </head>
+  <body>
+    <canvas id="world"></canvas>
+
+    <header class="top">
+      <a href="#inicio" class="brand"><img src="img/logo-blanco.svg" alt="Carolina Figueroa" /></a>
+      <nav>
+        <a href="#isla">3D</a>
+        <a href="#audiovisual">Audiovisual</a>
+        <a href="#interactive">Interactive</a>
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#contacto" class="pill">Contacto</a>
+      </nav>
+    </header>
+
+    <div class="hud">
+      <span class="hud-world">00 / 08</span>
+      <span class="hud-name">Inicio</span>
+      <span class="hud-hint">Desliza para recorrer</span>
+    </div>
+
+    <main>
+      <!-- HERO -->
+      <section id="inicio" class="hero" data-world="hero" data-name="Inicio">
+        <video class="hero-video" src="media/reel.mp4" poster="media/reel_poster.jpg" autoplay muted loop playsinline></video>
+        <div class="hero-shade"></div>
+        <div class="hero-copy">
+          <p class="kicker"><span class="dot"></span> Portafolio — 2026 · Medellín, CO</p>
+          <h1>
+            <img src="img/logo-blanco.svg" alt="Carolina Figueroa" class="hero-logo" />
+          </h1>
+          <p class="lead"><em>Diseñadora visual senior</em> &amp; audiovisual specialist.<br />3D, motion, experiencias interactivas y contenido con IA.</p>
+          <button class="btn" id="play-reel"><span>▶</span> Ver reel con sonido</button>
+        </div>
+        <div class="scroll-cue"><span></span>Ocho mundos. Desliza.</div>
+      </section>
+
+      <!-- 3D WORLDS (the canvas behind renders them) -->
+      <section id="isla" class="world" data-world="isla" data-name="Isla Pirata">
+        <div class="copy left">
+          <p class="kicker">01 / 08 · Escenario estilizado</p>
+          <h2>Un mundo<br /><em>en una isla.</em></h2>
+          <p>Props game-ready modelados, texturizados en Quixel Mixer y horneados para tiempo real. Lo que ves no es un render: es la escena corriendo en tu navegador.</p>
+          <ul class="specs"><li><b>3</b> palmeras · 1.164 caras</li><li><b>304</b> caras por barril</li><li><b>2K</b> PBR horneado</li></ul>
+        </div>
+      </section>
+
+      <section id="caja" class="world" data-world="caja" data-name="Caja pirata">
+        <div class="copy right">
+          <p class="kicker">02 / 08 · Prop game-ready</p>
+          <h2>Cincuenta y cuatro caras.<br /><em>Todo lo demás es textura.</em></h2>
+          <p>Desarma la caja: la geometría es mínima y el detalle vive en los mapas de normales, la curvatura y la calavera pintada a mano.</p>
+          <div class="counter"><span data-count="54">0</span><small>caras</small></div>
+        </div>
+      </section>
+
+      <section id="nefertiti" class="world" data-world="nefertiti" data-name="Nefertiti">
+        <div class="copy left">
+          <p class="kicker">03 / 08 · Retopología &amp; texturizado</p>
+          <h2>De 400 mil caras<br /><em>a 1.794.</em></h2>
+          <p>Retopología manual con RetopoFlow, horneado de normales y texturizado en Substance Painter. Del escaneo pesado a un modelo que corre en cualquier pantalla.</p>
+          <div class="counter"><span data-from="400000" data-count="1794">400.000</span><small>caras</small></div>
+        </div>
+      </section>
+
+      <section id="srluis" class="world" data-world="srluis" data-name="Sr Luis">
+        <div class="copy right">
+          <p class="kicker">04 / 08 · Personaje para videojuego</p>
+          <h2>Un personaje,<br /><em>listo para jugar.</em></h2>
+          <p>Esculpido en alta, retopologizado y horneado para tiempo real: de 1,5 millones de caras a 5.070, con rig y animaciones.</p>
+          <div class="counter"><span data-from="1500000" data-count="5070">1.500.000</span><small>caras</small></div>
+        </div>
+      </section>
+
+      <!-- AUDIOVISUAL: scroll-driven editing suite -->
+      <section id="audiovisual" class="pinned av" data-world="none" data-name="Audiovisual">
+        <div class="stage">
+          <div class="st-copy">
+            <p class="kicker">05 / 08 · Audiovisual</p>
+            <h2 class="steps">
+              <span>Edición<br /><em>al ritmo.</em></span>
+              <span>Motion<br /><em>&amp; storytelling.</em></span>
+              <span>Un contenido,<br /><em>todos los formatos.</em></span>
+            </h2>
+            <p class="st-sub">Desliza: tú mueves el cabezal.</p>
+          </div>
+          <div class="monitor">
+            <video src="media/reel_scrub.mp4" muted playsinline preload="auto"></video>
+            <div class="monitor-ui"><span class="rec">● PROGRAM</span><span class="tc">00:00:00:00</span></div>
+            <span class="ratio">16:9</span>
+          </div>
+          <div class="timeline">
+            <div class="ruler"></div>
+            <div class="track t-v2"><b>V2</b><div class="lane"></div></div>
+            <div class="track t-v1"><b>V1</b><div class="lane"></div></div>
+            <div class="track t-a1"><b>A1</b><div class="lane wave"></div></div>
+            <div class="playhead"><i></i></div>
+          </div>
+          <div class="wall">
+            <div class="wall-ring">
+              <video src="media/clip1.mp4" muted loop playsinline autoplay></video>
+              <video src="media/clip2.mp4" muted loop playsinline autoplay></video>
+              <video src="media/clip3.mp4" muted loop playsinline autoplay></video>
+              <video src="media/clip4.mp4" muted loop playsinline autoplay></video>
+              <video src="media/clip5.mp4" muted loop playsinline autoplay></video>
+              <video src="media/clip6.mp4" muted loop playsinline autoplay></video>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- INTERACTIVE -->
+      <section id="interactive" class="panel noctic" data-world="none" data-name="Interactive">
+        <img class="bleed" src="img/noctic1.jpg" alt="" />
+        <div class="panel-head on-image">
+          <p class="kicker">06 / 08 · Interactive · Unity</p>
+          <h2>Noctic<br /><em>is near.</em></h2>
+          <p>Videojuego de terror psicológico: concept art, personajes y escenarios. ¿Y si las pesadillas no fueran advertencias, sino el comienzo del final?</p>
+        </div>
+        <div class="strip">
+          <img src="img/noctic0.jpg" alt="Noctic is Near — título" />
+          <img src="img/noctic2.jpg" alt="Noctic is Near — criatura" />
+          <img src="img/card1.jpg" alt="Prototipo interactivo" />
+        </div>
+      </section>
+
+      <!-- PERSONAJES: Klaren · Solaris Hops · Insignias -->
+      <section id="personajes" class="pinned chars" data-world="none" data-name="Personajes">
+        <div class="stage">
+          <div class="ch-title">
+            <p class="kicker">07 / 08 · Personajes</p>
+            <h2 class="steps">
+              <span>Klaren,<br /><em>una vaca con carácter.</em></span>
+              <span>Del wireframe<br /><em>al render final.</em></span>
+              <span>Solaris Hops<br /><em>se fue a la playa.</em></span>
+              <span>Insignias 3D<br /><em>para gamificar.</em></span>
+            </h2>
+          </div>
+          <div class="poses">
+            <img src="img/klaren/pose1.jpg" alt="Klaren saludando" />
+            <img src="img/klaren/pose2.jpg" alt="Klaren curiosa" />
+            <img src="img/klaren/pose3.jpg" alt="Klaren descansando" />
+            <img src="img/klaren/pose4.jpg" alt="Klaren caminando" />
+          </div>
+          <div class="scan">
+            <img src="img/klaren/wire.jpg" alt="Klaren — retopología" />
+            <img src="img/klaren/rig.jpg" alt="Klaren — rig" class="l-rig" />
+            <img src="img/klaren/render.jpg" alt="Klaren — render final" class="l-render" />
+            <i class="scanline"></i>
+            <ol class="scan-steps"><li>Retopología</li><li>Rig</li><li>Render final</li></ol>
+          </div>
+          <div class="beach">
+            <img src="img/hop_beach.jpg" alt="Solaris Hops en la playa" class="beach-bg" />
+            <img src="img/hop.jpg" alt="Solaris Hops" class="hop" />
+          </div>
+          <div class="ring-wrap">
+            <div class="ring">
+              <img src="img/badges/b1.jpg" alt="" /><img src="img/badges/b2.jpg" alt="" /><img src="img/badges/b3.jpg" alt="" /><img src="img/badges/b4.jpg" alt="" /><img src="img/badges/b5.jpg" alt="" />
+              <img src="img/badges/b6.jpg" alt="" /><img src="img/badges/b7.jpg" alt="" /><img src="img/badges/b8.jpg" alt="" /><img src="img/badges/b9.jpg" alt="" /><img src="img/badges/b10.jpg" alt="" />
+            </div>
+          </div>
+          <div class="ch-dots"><i></i><i></i><i></i><i></i></div>
+        </div>
+      </section>
+
+      <!-- ABOUT -->
+      <section id="sobre-mi" class="panel dark about" data-world="none" data-name="Sobre mí">
+        <div class="about-grid">
+          <div>
+            <p class="kicker">08 / 08 · Sobre mí</p>
+            <h2>¿Cómo puede el diseño<br /><em>resolver mejor</em> un problema?</h2>
+            <p>Diseñadora audiovisual con 9 años de experiencia en creación de contenido, ilustración y comunicación visual, con conocimientos en 3D, motion graphics, inteligencia artificial y desarrollo de experiencias interactivas.</p>
+            <p>Exploro disciplinas y herramientas para convertir ideas en experiencias visuales: desde una pieza para redes hasta un personaje 3D, una animación o un prototipo interactivo.</p>
+          </div>
+          <ul class="disciplines">
+            <li><b>Visual Design</b><span>Ilustración · Branding · Social Media</span></li>
+            <li><b>Audiovisual</b><span>Edición · Motion Graphics · Storytelling</span></li>
+            <li><b>3D</b><span>Modelado · Sculpting · Texturizado · Render</span></li>
+            <li><b>Interactive</b><span>Unity · Prototipado · Game Development</span></li>
+            <li><b>AI Creative</b><span>Concept art · Exploración visual · Procesos</span></li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="contacto" class="panel contact" data-world="none" data-name="Contacto">
+        <p class="kicker">Hablemos</p>
+        <h2 class="big"><em>Cada frame,</em><br />con propósito.</h2>
+        <div class="contact-links">
+          <a href="mailto:carolinafigueroamorelo@gmail.com">carolinafigueroamorelo@gmail.com</a>
+          <a href="https://carolinafigueroamo.wixstudio.com/portafolio" target="_blank" rel="noopener">Portafolio Wix ↗</a>
+          <span>Medellín, Colombia</span>
+        </div>
+        <footer>© 2026 Carolina Figueroa · Hecho con Three.js, Blender y Remotion.</footer>
+      </section>
+    </main>
+
+    <div class="reel-modal" id="reel-modal">
+      <button class="close" aria-label="Cerrar">×</button>
+      <video src="media/reel_audio.mp4" controls playsinline></video>
+    </div>
+
+  </body>
+</html>
